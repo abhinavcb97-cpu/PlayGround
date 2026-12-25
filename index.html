@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#102f28">
+  <title>Monsoon Brawl — Kerala Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <header class="topline"><a class="brand" href="#" aria-label="Monsoon Brawl home"><span class="brand-mark">✳</span> MONSOON <b>BRAWL</b></a><div class="top-note"><span class="live-dot"></span> COASTAL CIRCUIT · KERALA, INDIA</div><button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♫ <span>SOUND ON</span></button></header>
+    <section class="game-shell" aria-label="Monsoon Brawl game">
+      <canvas id="game" aria-label="2D fighting game arena"></canvas>
+      <div class="hud" id="hud">
+        <div class="fighter-card left-card"><div class="fighter-meta"><span class="player-tag">PLAYER 01</span><strong id="name1">MAYA</strong><small id="style1">KALARIPAYATTU · THE TEMPEST</small></div><div class="health-track"><div class="health-fill p1-fill" id="health1"></div></div><div class="meter-track"><div class="meter-fill p1-meter" id="meter1"></div></div></div>
+        <div class="match-info"><div class="round-label" id="roundLabel">ROUND 01</div><div class="timer" id="timer">99</div><div class="round-pips" id="pips1"><i></i><i></i></div></div>
+        <div class="fighter-card right-card"><div class="fighter-meta"><span class="player-tag">PLAYER 02</span><strong id="name2">ARJUN</strong><small id="style2">CHENDAMELAM · THE IRON RHYTHM</small></div><div class="health-track"><div class="health-fill p2-fill" id="health2"></div></div><div class="meter-track"><div class="meter-fill p2-meter" id="meter2"></div></div><div class="round-pips" id="pips2" style="justify-content:flex-end;margin-top:3px"><i></i><i></i></div></div>
+      </div>
+      <div class="center-message" id="centerMessage" aria-live="polite"></div>
+      <div class="screen" id="screen">
+        <div class="screen-content" id="screenContent"></div>
+      </div>
+      <button class="pause-button" id="pauseButton" aria-label="Pause game">Ⅱ</button>
+      <div class="arena-caption"><span>VAZHAYIL THARAVADU</span><span>ALLEPPEY BACKWATERS · EST. 1892</span></div>
+    </section>
+    <footer class="below-game"><div class="controls-legend"><span><b class="keycap">A</b><b class="keycap">D</b> MOVE <b class="keycap">W</b> JUMP <b class="keycap">S</b> BLOCK <b class="keycap">F</b> PUNCH <b class="keycap">G</b> KICK <b class="keycap">H</b> SPECIAL</span><span class="versus-keys"><b>PLAYER 02</b> ARROWS + <b>K</b> <b>L</b> <b>;</b></span></div><div class="footer-note">BEST OF THREE <span>✦</span> BUILT FOR THE ARENA</div></footer>
+    <div class="touch-controls" id="touchControls" aria-label="Touch controls">
+      <div class="touch-cluster movement"><button data-key="a">◀</button><button data-key="w">▲</button><button data-key="d">▶</button><button data-key="s">▣</button></div>
+      <div class="touch-cluster attacks"><button data-key="f">PUNCH</button><button data-key="g">KICK</button><button data-key="h" class="special-touch">SPECIAL</button></div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
